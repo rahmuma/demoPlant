@@ -1,0 +1,97 @@
+/* body */
+
+body{
+    background-color:#f8f9fa;
+}
+
+/* navBarHover */
+
+.navbar-nav .nav-link{
+    transition:0.3s;
+}
+
+.navbar-nav .nav-link:hover{
+    color:#90EE90 !important;
+}
+
+
+/* imgCard */
+
+.card img{
+    height:250px;
+    object-fit:cover;
+}
+
+/* galleryImg */
+
+.gallery img{
+
+    height:220px;
+    object-fit:cover;
+
+}
+
+/* members */
+
+#membershipContent{
+
+    display:none;
+
+}
+
+/* ===========================
+   CUSTOM UNORDERED LIST
+   (Required)
+=========================== */
+
+.custom-list{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+.custom-list li{
+
+    background:#d1e7dd;
+    border:1px solid #198754;
+    border-radius:10px;
+    padding:12px;
+    margin-bottom:10px;
+    transition:0.3s;
+
+}
+
+.custom-list li:hover{
+
+    background:#198754;
+    color:white;
+
+}
+
+/* chat */
+
+#chatArea{
+
+    max-height:250px;
+
+    overflow-y:auto;
+
+}
+
+/* footer */
+
+footer{
+
+    margin-top:60px;
+
+}
+
+/*  responsiveImg */
+
+img{
+
+    max-width:100%;
+
+}
