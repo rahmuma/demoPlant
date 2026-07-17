@@ -12,6 +12,7 @@ body{
 
 .navbar-nav .nav-link:hover{
     color:#90EE90 !important;
+    
 }
 
 
@@ -39,10 +40,7 @@ body{
 
 }
 
-/* ===========================
-   CUSTOM UNORDERED LIST
-   (Required)
-=========================== */
+/* plantSuggestion */
 
 .custom-list{
 
